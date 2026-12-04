@@ -1,0 +1,26 @@
+{
+  "id": "script-034",
+  "topic_lane": "cognitive_biases",
+  "hook": "Stores use one fake number to {hijack your brain}.",
+  "subhook": "It is called the anchoring effect.",
+  "points": [
+    {
+      "label": "01",
+      "text": "The first price you see sets a permanent {mental baseline} for value.",
+      "highlight": "mental baseline"
+    },
+    {
+      "label": "02",
+      "text": "That original price tag makes a bad deal feel like a {massive win}.",
+      "highlight": "massive win"
+    },
+    {
+      "label": "03",
+      "text": "You stop evaluating value and start {justifying the discount}.",
+      "highlight": "justifying the discount"
+    }
+  ],
+  "cta": "Follow — The Unspoken Mind",
+  "target_seconds": 22,
+  "audioFile": "mixkit-zanarkand-forest-169.mp3"
+}
