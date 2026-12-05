@@ -1,0 +1,26 @@
+{
+  "id": "script-035",
+  "topic_lane": "attachment",
+  "hook": "You keep chasing people who {pull away} from you.",
+  "subhook": "It's not bad luck, it's psychology.",
+  "points": [
+    {
+      "label": "01",
+      "text": "Anxious attachment makes emotional chaos feel like {passionate love}.",
+      "highlight": "passionate love"
+    },
+    {
+      "label": "02",
+      "text": "Avoidant partners trigger an old addiction to {earning affection}.",
+      "highlight": "earning affection"
+    },
+    {
+      "label": "03",
+      "text": "Secure people feel boring because your brain mistakes {anxiety for chemistry}.",
+      "highlight": "anxiety for chemistry"
+    }
+  ],
+  "cta": "Follow — The Unspoken Mind",
+  "target_seconds": 22,
+  "audioFile": "mixkit-pondering-383.mp3"
+}
