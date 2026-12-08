@@ -1,0 +1,26 @@
+{
+  "id": "script-036",
+  "topic_lane": "dark_psychology",
+  "hook": "Manipulators use subtle pressure to {override your logic} instantly.",
+  "subhook": "Here is how to spot it.",
+  "points": [
+    {
+      "label": "01",
+      "text": "They create artificial deadlines so you {act without thinking} through choices.",
+      "highlight": "act without thinking"
+    },
+    {
+      "label": "02",
+      "text": "They frame basic boundaries as attacks to trigger {unearned personal guilt}.",
+      "highlight": "unearned personal guilt"
+    },
+    {
+      "label": "03",
+      "text": "Neutralize them immediately by demanding {time to process} every decision.",
+      "highlight": "time to process"
+    }
+  ],
+  "cta": "Follow — The Unspoken Mind",
+  "target_seconds": 22,
+  "audioFile": "mixkit-the-journey-79.mp3"
+}
