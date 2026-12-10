@@ -1,0 +1,26 @@
+{
+  "id": "script-037",
+  "topic_lane": "persuasion",
+  "hook": "Master negotiators use {this quiet framing trick} to steer your choices.",
+  "subhook": "Here is how they do it.",
+  "points": [
+    {
+      "label": "01",
+      "text": "They drop an extreme anchor to make the {real price} sound reasonable.",
+      "highlight": "real price"
+    },
+    {
+      "label": "02",
+      "text": "Offering a small concession triggers an automatic {need to reciprocate}.",
+      "highlight": "need to reciprocate"
+    },
+    {
+      "label": "03",
+      "text": "Framing options around potential loss forces your brain into {immediate action}.",
+      "highlight": "immediate action"
+    }
+  ],
+  "cta": "Follow — The Unspoken Mind",
+  "target_seconds": 22,
+  "audioFile": "mixkit-zanarkand-forest-169.mp3"
+}
