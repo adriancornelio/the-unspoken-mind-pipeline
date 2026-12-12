@@ -1,0 +1,26 @@
+{
+  "id": "script-038",
+  "topic_lane": "body_language",
+  "hook": "Your brain betrays your true thoughts through {three tiny movements}.",
+  "subhook": "Here is what they actually mean.",
+  "points": [
+    {
+      "label": "01",
+      "text": "When someone points their feet toward the exit, they want to {end the conversation}.",
+      "highlight": "end the conversation"
+    },
+    {
+      "label": "02",
+      "text": "A sudden spike in blinking means their brain is actively {processing a lie}.",
+      "highlight": "processing a lie"
+    },
+    {
+      "label": "03",
+      "text": "Covering the neck or collarbone signals a subconscious effort to {protect themselves}.",
+      "highlight": "protect themselves"
+    }
+  ],
+  "cta": "Follow — The Unspoken Mind",
+  "target_seconds": 22,
+  "audioFile": "mixkit-pondering-383.mp3"
+}
