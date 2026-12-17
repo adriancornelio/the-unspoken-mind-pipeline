@@ -1,0 +1,26 @@
+{
+  "id": "script-040",
+  "topic_lane": "attachment",
+  "hook": "Your brain mistakes {anxious attachment patterns} for real chemistry.",
+  "subhook": "Here is the psychological trap.",
+  "points": [
+    {
+      "label": "01",
+      "text": "Anxious attachment creates an {adrenaline surge} that your mind misinterprets as falling in love.",
+      "highlight": "adrenaline surge"
+    },
+    {
+      "label": "02",
+      "text": "When someone suddenly pulls away, your brain interprets their {emotional unavailability} as high value.",
+      "highlight": "emotional unavailability"
+    },
+    {
+      "label": "03",
+      "text": "Healthy stability feels boring until your nervous system finally {rewires its defaults}.",
+      "highlight": "rewires its defaults"
+    }
+  ],
+  "cta": "Follow — The Unspoken Mind",
+  "target_seconds": 22,
+  "audioFile": "mixkit-zanarkand-forest-169.mp3"
+}
